@@ -1,0 +1,41 @@
+{
+  "user_id": "88644ac7-0315-4fde-a82f-5c84d6b1059f",
+  "site_name": "ziadra2-portfolio",
+  "theme": {
+    "mode": "dark",
+    "colors": {
+    "background": "#0A0A0A",
+    "surface": "#161616",
+    "primary": "#FFFFFF",
+    "primary_soft": "#D4D4D4",
+    "accent": "#A3A3A3",
+    "text": "#F5F5F5",
+    "text_muted": "#A1A1A1",
+    "border": "#262626"
+  }
+  },
+  "logo_url": "https://asyetaaelgjbulaorbij.supabase.co/storage/v1/object/public/avatars/6e1bf987-0926-4ee4-9a41-6561eb781e91/profile/avatar-1766442578482.png",
+  "logo_inverted": true,
+  "Hero": {
+    "bio": "sdsdd",
+    "email": "zeyadali011@gmail.com",
+    "cv_link": "sdsad",
+    "lastName": "Ali",
+    "firstName": "Ahmed",
+    "description": "sasad",
+    "phone_number": "1111",
+    "hero_image_url": "https://asyetaaelgjbulaorbij.supabase.co/storage/v1/object/public/avatars/6e1bf987-0926-4ee4-9a41-6561eb781e91/profile/personal_photo-1766442570256.webp",
+    "hero_image_cover": false
+  },
+  "socialLinks": {
+    "github": "sdsdasd",
+    "linkedin": "sdasad"
+  },
+  "services": [],
+  "skills": [],
+  "experience": [],
+  "education": [],
+  "projects": [],
+  "milestone": [],
+  "published_at": null
+}
